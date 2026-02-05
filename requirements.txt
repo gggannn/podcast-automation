@@ -1,0 +1,12 @@
+# Xiaoyuzhou Podcast Processor Requirements
+
+# Web scraping and HTTP
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+
+# Audio transcription
+faster-whisper>=1.0.0
+
+# Audio processing (for potential format conversion)
+# Note: ffmpeg needs to be installed separately on the system

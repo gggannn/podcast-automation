@@ -1,0 +1,31 @@
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Project specific
+output/
+*.mp3
+*.wav
+*.m4a
+
+# Model cache (optional - comment out if you want to share models)
+# .cache/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Config files with personal data
+config.py
+.env
